@@ -1,4 +1,5 @@
 
+
 ## Installation and configuration
 
 1. Follow Georgios's instruction (https://github.com/gousiosg/pullreqs/blob/master/README.md) for the configuration of ruby environment. Part of it is shown as follows:
@@ -11,7 +12,7 @@ bundle install
 gem install mysql2 bson_ext
 </pre>
 2. Download GHTorrent [MySQL dump](http://ghtorrent-downloads.ewi.tudelft.nl/mysql/mysql-2019-06-01.tar.gz) and [MongoDB dump](http://ghtorrent-downloads.ewi.tudelft.nl/mongo-daily/mongo-dump-2019-06-30.tar.gz). And install them on your local machine.
-3. Create file config.yaml in folder according to the template. Change the database configuration.
+3. Create file `config.yaml` in the `bin/` folder according to the template. Change the database configuration.
 4. Use command ```pip install -r requirements.txt``` to install the python requirements (Here we use python 2.7)
 5. modify the bin/project_list.txt file, and add the projects that you want to analyze(in the format ```"owner repository"```). Here we take ```mozilla-services server-syncstorage``` as an example.
 6. Use command ```cd bin; python 1_extract_related_data.py``` to extract project related data into new tables. You will get a set of tables with name beginning with ```reduced_```. These table are directly related to the tables in GHTorrent MySQL database.
